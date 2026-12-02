@@ -8,3 +8,4 @@ csu:cs_GrowthFacilityType a skos:ConceptScheme ;
     dcterms:title "GrowthFacilityType" ;
     schema:description "Concept scheme including instances of the GrowthFacilityType class from the Charles Sturt University node of the Australian Plant Phenomics Network" ;
     schema:name "GrowthFacilityType" .
+

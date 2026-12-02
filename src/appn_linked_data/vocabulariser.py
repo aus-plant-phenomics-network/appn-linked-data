@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import json
 import logging
 import sys
 import textwrap
@@ -29,8 +30,19 @@ logger = logging.getLogger(__name__)
 
 ARG_FORMAT = "format"
 ARG_NODE = "node"
+ARG_OUTPUT_DIR = "output_dir"
 
 ARG_VALUE_ALL = "all"
+
+SOURCE_PATH = Path("./src/vocabulary_templates/")
+BUILD_PATH = Path("./build/vocabulary/")
+EXCEL_SHEET_BASENAME = "VocabularyTemplate_"
+EXCEL_SHEET_SUFFIX = ".xlsx"
+VOCABULARY_BASENAME = "_vocabulary"
+
+# Machine-readable companion to the per-node text reports: every issue logged
+# while generating each node's vocabulary, for the test suite to check.
+ISSUE_LOG_NAME = "issues.json"
 
 
 def process_argv(argv: list[str], settings: LinkedDataSettings) -> dict[str, Any]:
@@ -61,6 +73,14 @@ def process_argv(argv: list[str], settings: LinkedDataSettings) -> dict[str, Any
         choices=([*node_ids, ARG_VALUE_ALL]),
         action="append",
         help="APPN node abbreviated name or 'all' (default).",
+    )
+
+    parser.add_argument(
+        "-o",
+        "--output-dir",
+        type=Path,
+        default=BUILD_PATH,
+        help=f"Folder for generated vocabularies (default: {BUILD_PATH}). Issue reports are always written to {BUILD_PATH}.",
     )
 
     args = vars(parser.parse_args(argv[1:]))
@@ -106,12 +126,6 @@ def wrap_text(
     return "\n".join(rows).strip()
 
 
-SOURCE_PATH = Path("./src/vocabulary_templates/")
-BUILD_PATH = Path("./build/vocabulary/")
-EXCEL_SHEET_BASENAME = "VocabularyTemplate_"
-EXCEL_SHEET_SUFFIX = ".xlsx"
-VOCABULARY_BASENAME = "_vocabulary"
-
 ### MAIN PROGRAM ##############################################################
 
 if __name__ == "__main__":
@@ -123,12 +137,16 @@ if __name__ == "__main__":
 
     nodes = args["node"]
     formats = args["format"]
+    output_path: Path = args[ARG_OUTPUT_DIR]
 
     timestamp = datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds")
 
     BUILD_PATH.mkdir(parents=True, exist_ok=True)
+    output_path.mkdir(parents=True, exist_ok=True)
 
     appn_vocabulary_path = None
+
+    issue_log: dict[str, list[dict[str, str]]] = {}
 
     # Generate vocabulary for each selected node in turn.
     for node in nodes:
@@ -158,13 +176,22 @@ if __name__ == "__main__":
                 appn_vocabulary_checked = False
                 for output_format in formats:
                     vocabulary_path = (
-                        BUILD_PATH / f"{node}_vocabulary.{output_format.value}"
+                        output_path / f"{node}_vocabulary.{output_format.value}"
                     )
                     parser.serialize(vocabulary_path)
 
                     if node == CENTRAL_ORGANISATION and not appn_vocabulary_checked:
                         appn_vocabulary_path = vocabulary_path
                         appn_vocabulary_checked = True
+
+                issue_log[node] = [
+                    {
+                        "level": log_record.levelname,
+                        "issue_type": log_record.__dict__[ISSUE_TYPE].name,
+                        "message": log_record.getMessage(),
+                    }
+                    for log_record in logged_issues
+                ]
 
                 report_path = BUILD_PATH / f"{node}_report.txt"
                 with report_path.open("w") as report:
@@ -210,3 +237,9 @@ if __name__ == "__main__":
                                     report.write(
                                         f"    {index + 1:>4d}: {wrap_text(log_record.getMessage(), 100, 10, 10)}\n"
                                     )
+
+    with (BUILD_PATH / ISSUE_LOG_NAME).open("w") as issue_log_file:
+        json.dump(
+            {"generated": timestamp, "nodes": issue_log}, issue_log_file, indent=2
+        )
+        issue_log_file.write("\n")

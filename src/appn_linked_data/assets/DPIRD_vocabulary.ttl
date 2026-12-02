@@ -1,5 +1,5 @@
-@prefix dpird: <https://id.plantphenomics.org.au/DPIRD/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dpird: <https://id.plantphenomics.org.au/DPIRD/> .
 @prefix schema: <http://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
@@ -8,3 +8,4 @@ dpird:cs_GrowthFacilityType a skos:ConceptScheme ;
     dcterms:title "GrowthFacilityType" ;
     schema:description "Concept scheme including instances of the GrowthFacilityType class from the WA Department of Primary Industries and Regional Development node of the Australian Plant Phenomics Network" ;
     schema:name "GrowthFacilityType" .
+

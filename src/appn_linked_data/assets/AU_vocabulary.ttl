@@ -40,152 +40,152 @@ au:gf_GEN1000 a schema:IndividualProduct,
     skos:prefLabel "GEN1000 (GrowthFacility)" ;
     appn:gasSupply "small project, short plants" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:lights "light 550   per shelf (2 shelves)" ;
+    appn:lights "lights 550   per shelf (2 shelves)" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "shades gen 1000 info" ;
-    appn:temperatureRange "temperature range of 6 to 45 degree celcius lights on 4 to 45 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 6 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off" .
 
 au:gf_GH01 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro. Shade 50% 90% (not installed) and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH01" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro. Shade 50% 90% (not installed) and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH01" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH01 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 2 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 2 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "50% 90% (not installed)" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH02 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 2 x 36w fluorescent 15 x fixed spectrum grow lights; shade: 0.5; size 48m (6 *8); physical containment level: PC2." ;
     dcterms:title "GH02" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 2 x 36w fluorescent 15 x fixed spectrum grow lights; shade: 0.5; size 48m (6 *8); physical containment level: PC2." ;
     schema:name "GH02" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH02 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH03 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH03" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH03" ;
     schema:size "size 48m (6 *8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH03 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 400w floods 2 x 36w fluros" ;
+    appn:lights "lights 4 x 400w floods 2 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH04 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 8 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH04" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x 150w floods 1 x 36w fluorescent 8 x fixed spectrum grow lights; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH04" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH04 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH05 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type chilled; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 50% blockout; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH05" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type chilled; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights; shade: 50% blockout; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH05" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH05 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH06 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 36 x philips fixed spectrum grow lights; shade: 0.5; size 72m (9*8); physical containment level: PC2." ;
     dcterms:title "GH06" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 36 x philips fixed spectrum grow lights; shade: 0.5; size 72m (9*8); physical containment level: PC2." ;
     schema:name "GH06" ;
     schema:size "size 48m (6 *8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH06 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 400w floods 2 x 36w fluros" ;
+    appn:lights "lights 4 x 400w floods 2 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH07 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH07" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH07" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH07 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH08 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH08" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH08" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -193,19 +193,19 @@ au:gf_GH08 a schema:IndividualProduct,
     appn:airConditioning "a/c type ahu" ;
     appn:biocontainmentLevel appnid:bc_BC5.2.4 ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH09 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH09" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH09" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -213,19 +213,19 @@ au:gf_GH09 a schema:IndividualProduct,
     appn:airConditioning "a/c type ahu" ;
     appn:biocontainmentLevel appnid:bc_BC5.2.4 ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro" ;
+    appn:lights "lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH10 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type chilled; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 12 x philips fixed spectrum grow lights; shade: 0.5; size 24m (3*8); sensors: DroughtSpotter_1; physical containment level: PC2." ;
     dcterms:title "GH10" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type chilled; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 12 x philips fixed spectrum grow lights; shade: 0.5; size 24m (3*8); sensors: DroughtSpotter_1; physical containment level: PC2." ;
     schema:name "GH10" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -233,19 +233,19 @@ au:gf_GH10 a schema:IndividualProduct,
     appn:airConditioning "a/c type ahu" ;
     appn:biocontainmentLevel appnid:bc_BC5.2.4 ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH11 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 26 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH11" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 26 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH11" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -253,19 +253,19 @@ au:gf_GH11 a schema:IndividualProduct,
     appn:airConditioning "a/c type ahu" ;
     appn:biocontainmentLevel appnid:bc_BC5.2.4 ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH12 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 2 x 150w  floods 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH12" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 2 x 150w  floods 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH12" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -275,149 +275,149 @@ au:gf_GH12 a schema:IndividualProduct,
     appn:lights "lights 2 x 150w  floods 10 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH13 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 28 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH13" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 28 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH13" ;
     schema:size "size 48m (6 *8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH13 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights" ;
+    appn:lights "lights 4 x 400w floods 2 x 36w fluorescent 15 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH14 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evap/heat coil; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH14" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evap/heat coil; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH14" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH14 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH15 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 2 x 36w fluorescent; shade: 0.5; size 48m (6 *8); physical containment level: PC2." ;
     dcterms:title "GH15" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 54w x led floods 2 x 36w fluorescent; shade: 0.5; size 48m (6 *8); physical containment level: PC2." ;
     schema:name "GH15" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH15 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights" ;
+    appn:lights "lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH16 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH16" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH16" ;
     schema:size "size 48m (6 *8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH16 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 400w floods 2 x 36w fluros 15 x fixed spectrum grow lights" ;
+    appn:lights "lights 4 x 400w floods 2 x 36w fluorescent 15 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH17 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH17" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH17" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH17 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 5 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights" ;
+    appn:lights "lights 5 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH18 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 8 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 2 x 36w fluorescent 20 x fixed spectrum grow lights; shade: 0.5; size 72m (9*8); physical containment level: PC2." ;
     dcterms:title "GH18" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 5 x 150w floods 1 x 36w fluro 8 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type evaporative cooling/hydroponic heat; temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating; lights 4 x 400w floods 2 x 36w fluorescent 20 x fixed spectrum grow lights; shade: 0.5; size 72m (9*8); physical containment level: PC2." ;
     schema:name "GH18" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH18 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 5 x 150w floods 1 x 36w fluro 8 x fixed spectrum grow lights" ;
+    appn:lights "lights 5 x 150w floods 1 x 36w fluorescent 8 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH19 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type chilled and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% blockout and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     dcterms:title "GH19" ;
-    schema:description "Glasshouse with a/c type chilled and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights. Shade 50% blockout and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 2 x 150w floods 1 x 36w fluorescent; shade: 0.5; size 24m (3*8); physical containment level: PC2." ;
     schema:name "GH19" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH19 (GrowthFacility)" ;
     appn:airConditioning "a/c type chilled" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 2 x 150w floods 1 x 36w fluro 10 x fixed spectrum grow lights" ;
+    appn:lights "lights 2 x 150w floods 1 x 36w fluorescent 10 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "50% blockout" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH20 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 72m (9*8), lights 4 x 400w floods 36 x philips fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 132.1m." ;
     dcterms:title "GH20" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 72m (9*8), lights 4 x 400w floods 36 x philips fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 132.1m." ;
     schema:name "GH20" ;
     schema:size "size 72m (9*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -427,73 +427,73 @@ au:gf_GH20 a schema:IndividualProduct,
     appn:lights "lights 4 x 400w floods 36 x philips fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH21 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 143.2m." ;
     dcterms:title "GH21" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 143.2m." ;
     schema:name "GH21" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH21 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH22 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 142.2m; physical containment level: PC2." ;
     dcterms:title "GH22" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 142.2m; physical containment level: PC2." ;
     schema:name "GH22" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH22 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH24 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 143.2m; physical containment level: PC2." ;
     dcterms:title "GH24" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Glasshouse with air conditioning a/c type ahu; temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating; lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent; shade: 0.5; size 143.2m; physical containment level: PC2." ;
     schema:name "GH24" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH24 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH25DS a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type chilled and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 12 x philips fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100168; physical containment level: PC2." ;
     dcterms:title "GH25 DS" ;
-    schema:description "Glasshouse with a/c type chilled and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 12 x philips fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100168; physical containment level: PC2." ;
     schema:name "GH25 DS" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
@@ -506,188 +506,188 @@ au:gf_GH25DS a schema:IndividualProduct,
     appn:lights "lights 4 x 150w floods 12 x philips fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH26PE a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 26 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100166; physical containment level: PC2." ;
     dcterms:title "GH26 PE" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 26 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100166; physical containment level: PC2." ;
     schema:name "GH26 PE" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH26 PE (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 26 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 26 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH27 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100167; physical containment level: PC2." ;
     dcterms:title "GH27" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100167; physical containment level: PC2." ;
     schema:name "GH27" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH27 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH28 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 28 cooling 19 heating. Size 24m (3*8), lights 4 x 54w x led floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100169; physical containment level: non-PC2." ;
     dcterms:title "GH28" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 28 cooling 19 heating. Size 24m (3*8), lights 4 x 54w x led floods 1 x 36w fluro. Shade 50% and BC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100169; physical containment level: non-PC2." ;
     schema:name "GH28" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH28 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 54w x led floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 54w x led floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 28 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 28 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH29 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative/heat coil and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 54w x led floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100170; physical containment level: non-PC2." ;
     dcterms:title "GH29" ;
-    schema:description "Glasshouse with a/c type evaporative/heat coil and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 54w x led floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20; serialNumber: 100170; physical containment level: non-PC2." ;
     schema:name "GH29" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH29 (GrowthFacility)" ;
     appn:airConditioning "a/c type evap/heat coil" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 54w x led floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 54w x led floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH30 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 54w x led floods 2 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20 flex; serialNumber: 100165; physical containment level: non-PC2." ;
     dcterms:title "GH30" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 48m (6 *8), lights 4 x 54w x led floods 2 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20 flex; serialNumber: 100165; physical containment level: non-PC2." ;
     schema:name "GH30" ;
     schema:size "size 48m (6 *8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH30 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 54w x led floods 2 x 36w fluro" ;
+    appn:lights "lights 4 x 54w x led floods 2 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH31 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20 flex; serialNumber: 100164; physical containment level: non-PC2." ;
     dcterms:title "GH31" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off; lights 20 - 1000; size 1.9 m2, height 1.46 m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: PGC 20 flex; serialNumber: 100164; physical containment level: non-PC2." ;
     schema:name "GH31" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH31 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluro" ;
+    appn:lights "lights 2 x 150w floods 2 x 54w x led floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH32 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 7.5 m2, height 2.4m; humidity control up to 90%; brand: conviron; model: BDW 80; serialNumber: 100158-LED; physical containment level: PC2." ;
     dcterms:title "GH32" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 24m (3*8), lights 4 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 7.5 m2, height 2.4m; humidity control up to 90%; brand: conviron; model: BDW 80; serialNumber: 100158-LED; physical containment level: PC2." ;
     schema:name "GH32" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH32 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 4 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH33 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 72m (9*8), lights 4 x 400w floods 2 x 36w fluros 20 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    dcterms:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; gas supply, 6 stn watering system. lma; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100159-LED; physical containment level: PC2." ;
     dcterms:title "GH33" ;
-    schema:description "Glasshouse with a/c type evaporative cooling/hydroponic heat and temperature range of 27 cooling 19 heating. Size 72m (9*8), lights 4 x 400w floods 2 x 36w fluros 20 x fixed spectrum grow lights. Shade 50% and PC2 containment level." ;
+    schema:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; gas supply, 6 stn watering system. lma; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100159-LED; physical containment level: PC2." ;
     schema:name "GH33" ;
     schema:size "size 72m (9*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH33 (GrowthFacility)" ;
     appn:airConditioning "a/c type evaporative cooling/hydroponic heat" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 4 x 400w floods 2 x 36w fluros 20 x fixed spectrum grow lights" ;
+    appn:lights "lights 4 x 400w floods 2 x 36w fluorescent 20 x fixed spectrum grow lights" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 27 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 27 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_GH34 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 13.5 m2, height 2m; humidity control up to 90%; brand: conviron; model: MTPS 216; serialNumber: 100162; physical containment level: PC2." ;
     dcterms:title "GH34" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 24m (3*8), lights 2 x 150w floods 1 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 13.5 m2, height 2m; humidity control up to 90%; brand: conviron; model: MTPS 216; serialNumber: 100162; physical containment level: PC2." ;
     schema:name "GH34" ;
     schema:size "size 24m (3*8)" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "GH34 (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 2 x 150w floods 1 x 36w fluro" ;
+    appn:lights "lights 2 x 150w floods 1 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_RI.1 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    dcterms:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170165; physical containment level: PC2." ;
     dcterms:title "RI.1" ;
     schema:brand "conviron" ;
-    schema:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    schema:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170165; physical containment level: PC2." ;
     schema:identifier "100168" ;
     schema:model "PGC 20" ;
     schema:name "RI.1" ;
@@ -697,20 +697,20 @@ au:gf_RI.1 a schema:IndividualProduct,
     skos:prefLabel "RI.1 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.2 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 6 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off; lights 550   per shelf (2 shelves); shade: shades gen 1000 info; size 0.53 m2 per shelf; small project, short plants; brand: conviron; serialNumber: 200505; physical containment level: PC2." ;
     dcterms:title "RI.2" ;
     schema:brand "conviron" ;
-    schema:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    schema:description "Reach-in growth chamber with temperature range of 6 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off; lights 550   per shelf (2 shelves); shade: shades gen 1000 info; size 0.53 m2 per shelf; small project, short plants; brand: conviron; serialNumber: 200505; physical containment level: PC2." ;
     schema:identifier "100166" ;
     schema:model "PGC 20" ;
     schema:name "RI.2" ;
@@ -720,20 +720,20 @@ au:gf_RI.2 a schema:IndividualProduct,
     skos:prefLabel "RI.2 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.3 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    dcterms:description "Reach-in growth chamber with temperature range of 10 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off; lights 0-210; shade: shades sanyo mlr-351; size 0.2 m2 per shelf, up to 5 shelves; short day room; brand: sanyo; model: MLR-351; physical containment level: PC2." ;
     dcterms:title "RI.3" ;
     schema:brand "conviron" ;
-    schema:description "Reach-in growth chamber (Conviron, PGC 20) with temperature range of temperature lights on 10 to 40 lights off 4 to 40. Size 1.9 m2, height 1.46 m, lights light 20 - 1000. PC2 containment level and gas supply, co2 to 3000 ppm. With humidity up to 90%." ;
+    schema:description "Reach-in growth chamber with temperature range of 10 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off; lights 0-210; shade: shades sanyo mlr-351; size 0.2 m2 per shelf, up to 5 shelves; short day room; brand: sanyo; model: MLR-351; physical containment level: PC2." ;
     schema:identifier "100167" ;
     schema:model "PGC 20" ;
     schema:name "RI.3" ;
@@ -743,10 +743,10 @@ au:gf_RI.3 a schema:IndividualProduct,
     skos:prefLabel "RI.3 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.4 a schema:IndividualProduct,
         skos:Concept,
@@ -766,9 +766,9 @@ au:gf_RI.4 a schema:IndividualProduct,
     skos:prefLabel "RI.4 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.5 a schema:IndividualProduct,
         skos:Concept,
@@ -788,9 +788,9 @@ au:gf_RI.5 a schema:IndividualProduct,
     skos:prefLabel "RI.5 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.6 a schema:IndividualProduct,
         skos:Concept,
@@ -810,9 +810,9 @@ au:gf_RI.6 a schema:IndividualProduct,
     skos:prefLabel "RI.6 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_RI.7 a schema:IndividualProduct,
         skos:Concept,
@@ -832,83 +832,83 @@ au:gf_RI.7 a schema:IndividualProduct,
     skos:prefLabel "RI.7 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 40 degree celcius lights on 4 to 40 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 40 degrees Celsius lights on 4 to 40 degrees Celsius lights off" .
 
 au:gf_SHB a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 132.1m, lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50%. NW Smart house." ;
+    dcterms:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 13.5 m2, height 2m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: MTPS 216; serialNumber: 100163; physical containment level: PC2." ;
     dcterms:title "SHB" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 132.1m, lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50%. NW Smart house." ;
+    schema:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 13.5 m2, height 2m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: MTPS 216; serialNumber: 100163; physical containment level: PC2." ;
     schema:name "SHB" ;
     schema:size "size 132.1m" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "SHB (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro" ;
+    appn:lights "lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent" ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_SHC a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 143.2m, lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50%. NE Smarthouse. " ;
+    dcterms:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100160-LED; physical containment level: non-PC2." ;
     dcterms:title "SHC" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 143.2m, lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50%. NE Smarthouse. " ;
+    schema:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100160-LED; physical containment level: non-PC2." ;
     schema:name "SHC" ;
     schema:size "size 143.2m" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "SHC (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 6 x 400w hpi-t symmetry floods 4 x 36w fluro" ;
+    appn:lights "lights 6 x 400w hpi-t symmetry floods 4 x 36w fluorescent" ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_SHE a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 142.2m, lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100161-LED; physical containment level: non-PC2." ;
     dcterms:title "SHE" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 142.2m, lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Walk-in growth room with temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off; lights 20 - 1000; size 11.3 m2, height 2.4m; gas supply, CO2 to 3000 ppm; humidity control up to 90%; brand: conviron; model: BDW 120; serialNumber: 100161-LED; physical containment level: non-PC2." ;
     schema:name "SHE" ;
     schema:size "size 142.2m" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "SHE (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro" ;
+    appn:lights "lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_SHF a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 143.2m, lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50% and PC2 containment level." ;
+    dcterms:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170166; physical containment level: PC2." ;
     dcterms:title "SHF" ;
-    schema:description "Glasshouse with a/c type ahu and temperature range of 25 cooling 19 heating. Size 143.2m, lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro. Shade 50% and PC2 containment level." ;
+    schema:description "Walk-in growth room with temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170166; physical containment level: PC2." ;
     schema:name "SHF" ;
     schema:size "size 143.2m" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "SHF (GrowthFacility)" ;
     appn:airConditioning "a/c type ahu" ;
     appn:hasGrowthFacilityType appnid:gft_Glasshouse ;
-    appn:lights "lights 5 x zones of fixed spectrum led light bars 3 x 400w hpi-t symmetry floods 4 x 36w fluro" ;
+    appn:lights "lights 5 x zones of fixed spectrum led lights bars 3 x 400w hpi-t symmetry floods 4 x 36w fluorescent" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "0.5" ;
-    appn:temperatureRange "temperature range of 25 degree celcius cooling 19 degree celcius heating" .
+    appn:temperatureRange "temperature range of 25 degrees Celsius cooling 19 degrees Celsius heating" .
 
 au:gf_SanyoMLR351 a schema:IndividualProduct,
         skos:Concept,
@@ -924,12 +924,12 @@ au:gf_SanyoMLR351 a schema:IndividualProduct,
     schema:size "size 0.2 m2 per shelf, up to 5 shelves" ;
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "sanyo MLR-351 (GrowthFacility)" ;
-    appn:gasSupply " short day room" ;
+    appn:gasSupply "short day room" ;
     appn:hasGrowthFacilityType appnid:gft_ReachInGrowthChamber ;
-    appn:lights "light 0-210" ;
+    appn:lights "lights 0-210" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
     appn:shade "shades sanyo mlr-351" ;
-    appn:temperatureRange "temperature range of 10 to 45 degree celcius lights on 4 to 45 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 45 degrees Celsius lights on 4 to 45 degrees Celsius lights off" .
 
 au:gf_WI.1 a schema:IndividualProduct,
         skos:Concept,
@@ -948,10 +948,10 @@ au:gf_WI.1 a schema:IndividualProduct,
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "WI.1 (GrowthFacility)" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 10 to 37 degree celcius lights on 4 to 37 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off" .
 
 au:gf_WI.2 a schema:IndividualProduct,
         skos:Concept,
@@ -971,10 +971,10 @@ au:gf_WI.2 a schema:IndividualProduct,
     skos:prefLabel "WI.2 (GrowthFacility)" ;
     appn:gasSupply "gas supply, 6 stn watering system. lma" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 10 to 37 degree celcius lights on 4 to 37 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off" .
 
 au:gf_WI.3 a schema:IndividualProduct,
         skos:Concept,
@@ -993,10 +993,10 @@ au:gf_WI.3 a schema:IndividualProduct,
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "WI.3 (GrowthFacility)" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 15 to 35 degree celcius lights on 10 to 35 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off" .
 
 au:gf_WI.4 a schema:IndividualProduct,
         skos:Concept,
@@ -1016,10 +1016,10 @@ au:gf_WI.4 a schema:IndividualProduct,
     skos:prefLabel "WI.4 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 15 to 35 degree celcius lights on 10 to 35 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off" .
 
 au:gf_WI.5 a schema:IndividualProduct,
         skos:Concept,
@@ -1038,9 +1038,9 @@ au:gf_WI.5 a schema:IndividualProduct,
     skos:inScheme au:cs_GrowthFacility ;
     skos:prefLabel "WI.5 (GrowthFacility)" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 37 degree celcius lights on 4 to 37 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off" .
 
 au:gf_WI.6 a schema:IndividualProduct,
         skos:Concept,
@@ -1060,19 +1060,19 @@ au:gf_WI.6 a schema:IndividualProduct,
     skos:prefLabel "WI.6 (GrowthFacility)" ;
     appn:gasSupply "gas supply, CO2 to 3000 ppm" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
-    appn:temperatureRange "temperature range of 10 to 37 degree celcius lights on 4 to 37 degree celcius lights off " .
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
+    appn:temperatureRange "temperature range of 10 to 37 degrees Celsius lights on 4 to 37 degrees Celsius lights off" .
 
 au:gf_WI.7 a schema:IndividualProduct,
         skos:Concept,
         appn:GrowthFacility,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "Walk-in growth room (Conviron GR 96) with temperature range of temperature lights on 15 to 35 lights off 10 to 35. Size 15.8 m2, lights light 20 - 1000. PC2 containment level. With humidity up to 90%." ;
+    dcterms:description "Walk-in growth room; temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170166; physical containment level: PC2." ;
     dcterms:title "WI.7" ;
     schema:brand "conviron" ;
-    schema:description "Walk-in growth room (Conviron GR 96) with temperature range of temperature lights on 15 to 35 lights off 10 to 35. Size 15.8 m2, lights light 20 - 1000. PC2 containment level. With humidity up to 90%." ;
+    schema:description "Walk-in growth room; temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off; lights 20 - 1000; size 15.8 m2; drought spotter 96 stations; humidity control up to 90%; brand: conviron; model: GR 96; serialNumber: 170166; physical containment level: PC2." ;
     schema:identifier "170166" ;
     schema:model "GR 96" ;
     schema:name "WI.7" ;
@@ -1082,10 +1082,10 @@ au:gf_WI.7 a schema:IndividualProduct,
     skos:prefLabel "WI.7 (GrowthFacility)" ;
     appn:gasSupply "drought spotter 96 stations" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 15 to 35 degree celcius lights on 10 to 35 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off" .
 
 au:gf_WI.8 a schema:IndividualProduct,
         skos:Concept,
@@ -1105,58 +1105,46 @@ au:gf_WI.8 a schema:IndividualProduct,
     skos:prefLabel "WI.8 (GrowthFacility)" ;
     appn:gasSupply "drought spotter 96 stations" ;
     appn:hasGrowthFacilityType appnid:gft_WalkInGrowthRoom ;
-    appn:humidityControl "humidity up to 90%" ;
-    appn:lights "light 20 - 1000" ;
+    appn:humidityControl "humidity control up to 90%" ;
+    appn:lights "lights 20 - 1000" ;
     appn:physicalContainmentLevel appnid:pc_PC2 ;
-    appn:temperatureRange "temperature range of 15 to 35 degree celcius lights on 10 to 35 degree celcius lights off " .
+    appn:temperatureRange "temperature range of 15 to 35 degrees Celsius lights on 10 to 35 degrees Celsius lights off" .
 
 au:platform_DroughSpotter_1 a schema:IndividualProduct,
         skos:Concept,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_1" ;
     dcterms:title "DroughSpotter_1" ;
-    schema:brand "phenospex" ;
-    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
-    schema:identifier "0032GE2" ;
-    schema:model "droughtspotter" ;
+    schema:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_1" ;
     schema:name "DroughSpotter_1" ;
-    schema:serialNumber "0032GE2" ;
+    skos:exactMatch au:platform_DroughtSpotter_1 ;
     skos:inScheme au:cs_Platform ;
-    skos:prefLabel "DroughSpotter_1 (Platform)" ;
-    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+    skos:prefLabel "DroughSpotter_1 (Platform)" .
 
 au:platform_DroughSpotter_2 a schema:IndividualProduct,
         skos:Concept,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_2" ;
     dcterms:title "DroughSpotter_2" ;
-    schema:brand "phenospex" ;
-    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
-    schema:identifier "0033GE2" ;
-    schema:model "droughtspotter" ;
+    schema:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_2" ;
     schema:name "DroughSpotter_2" ;
-    schema:serialNumber "0033GE2" ;
+    skos:exactMatch au:platform_DroughtSpotter_2 ;
     skos:inScheme au:cs_Platform ;
-    skos:prefLabel "DroughSpotter_2 (Platform)" ;
-    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+    skos:prefLabel "DroughSpotter_2 (Platform)" .
 
 au:platform_DroughSpotter_3 a schema:IndividualProduct,
         skos:Concept,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_3" ;
     dcterms:title "DroughSpotter_3" ;
-    schema:brand "phenospex" ;
-    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
-    schema:identifier "P144001" ;
-    schema:model "droughtspotter" ;
+    schema:description "Deprecated – use https://id.plantphenomics.org.au/AU/platform_DroughtSpotter_3" ;
     schema:name "DroughSpotter_3" ;
-    schema:serialNumber "P144001" ;
+    skos:exactMatch au:platform_DroughtSpotter_3 ;
     skos:inScheme au:cs_Platform ;
-    skos:prefLabel "DroughSpotter_3 (Platform)" ;
-    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+    skos:prefLabel "DroughSpotter_3 (Platform)" .
 
 au:platform_PHENOCT_1 a schema:IndividualProduct,
         skos:Concept,
@@ -1180,7 +1168,7 @@ au:sensor_XEYE3025_1 a schema:IndividualProduct,
         appn:Sensor ;
     dcterms:description "Image area 30 x 25 cm^2; Pixel size 45 / 90 / 135 / 180 to 405 micron or 50 / 100 / 200 to 400 micron; Max. frame rate up to 16 fps 24/7; Scintillator: CsI ; Energy range up to 160 keV or 225 keV; Interface: CameraLink Medium or Ethernet" ;
     dcterms:title "XEYE3025_1" ;
-    schema:brand "praunhofer" ;
+    schema:brand "fraunhofer" ;
     schema:description "Image area 30 x 25 cm^2; Pixel size 45 / 90 / 135 / 180 to 405 micron or 50 / 100 / 200 to 400 micron; Max. frame rate up to 16 fps 24/7; Scintillator: CsI ; Energy range up to 160 keV or 225 keV; Interface: CameraLink Medium or Ethernet" ;
     schema:identifier "403816" ;
     schema:model "XEye3025" ;
@@ -1192,9 +1180,9 @@ au:sensor_XEYE3025_1 a schema:IndividualProduct,
 
 au:but_Awn a skos:Concept,
         appn:BiologicalUnitType ;
-    dcterms:description "An ObservationUnit comprising an awn" ;
+    dcterms:description "A BiologicalUnit comprising an awn" ;
     dcterms:title "awn" ;
-    schema:description "An ObservationUnit comprising an awn" ;
+    schema:description "A BiologicalUnit comprising an awn" ;
     schema:name "awn" ;
     skos:exactMatch <http://purl.obolibrary.org/obo/PO_0025349> ;
     skos:inScheme au:cs_BiologicalUnitType ;
@@ -1202,9 +1190,9 @@ au:but_Awn a skos:Concept,
 
 au:but_Grain a skos:Concept,
         appn:BiologicalUnitType ;
-    dcterms:description "An ObservationUnit comprising a grain" ;
+    dcterms:description "A BiologicalUnit comprising a grain" ;
     dcterms:title "grain" ;
-    schema:description "An ObservationUnit comprising a grain" ;
+    schema:description "A BiologicalUnit comprising a grain" ;
     schema:name "grain" ;
     skos:exactMatch <http://purl.obolibrary.org/obo/PO_0009010> ;
     skos:inScheme au:cs_BiologicalUnitType ;
@@ -2176,13 +2164,13 @@ au:ov_ProjectedShootArea a schema:DefinedTerm,
         appn:ObservedVariable,
         appn:Trait ;
     dcterms:description "The projected shoot area of a plant." ;
-    dcterms:title "projected shoot area " ;
+    dcterms:title "projected shoot area" ;
     schema:description "The projected shoot area of a plant." ;
-    schema:name "projected shoot area " ;
+    schema:name "projected shoot area" ;
     skos:altLabel "PSA",
-        "shoot_area_projected " ;
+        "shoot_area_projected" ;
     skos:inScheme au:cs_ObservedVariable ;
-    skos:prefLabel "projected shoot area  (ObservedVariable)" ;
+    skos:prefLabel "projected shoot area (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
     appn:forBiologicalUnitType appnid:but_Shoot ;
     appn:hasScale appnid:scale_Kilopixels ;
@@ -2473,8 +2461,7 @@ au:ov_SeedLength a schema:DefinedTerm,
     dcterms:title "seed length" ;
     schema:description "Distance between two most distal points of seed." ;
     schema:name "seed length" ;
-    skos:altLabel "SeedLength",
-        "SeedLength_mm" ;
+    skos:altLabel "SeedLength_mm, SeedLength" ;
     skos:exactMatch <http://purl.obolibrary.org/obo/TO_0000146> ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "seed length (ObservedVariable)" ;
@@ -2645,8 +2632,7 @@ au:ov_SeedSphericalRatio a schema:DefinedTerm,
     dcterms:title "seed spherical ratio" ;
     schema:description "Numerical shape descriptor of seed." ;
     schema:name "seed spherical ratio" ;
-    skos:altLabel "SeedSphericalRatio",
-        "SphericalRatio" ;
+    skos:altLabel "SphericalRatio, SeedSphericalRatio" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "seed spherical ratio (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2697,8 +2683,7 @@ au:ov_SeedSurfaceArea a schema:DefinedTerm,
     dcterms:title "seed surface area" ;
     schema:description "Surface area of the seed." ;
     schema:name "seed surface area" ;
-    skos:altLabel "SeedSurfaceArea",
-        "SeedSurfaceArea_mm2" ;
+    skos:altLabel "SeedSurfaceArea_mm2, SeedSurfaceArea" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "seed surface area (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2715,8 +2700,7 @@ au:ov_SeedVolume a schema:DefinedTerm,
     dcterms:title "seed volume" ;
     schema:description "Volume of the seed." ;
     schema:name "seed volume" ;
-    skos:altLabel "SeedVolume",
-        "SeedVolume_mm3" ;
+    skos:altLabel "SeedVolume_mm3, SeedVolume" ;
     skos:exactMatch <http://purl.obolibrary.org/obo/TO_0007000> ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "seed volume (ObservedVariable)" ;
@@ -2819,11 +2803,11 @@ au:ov_SpikeCATRadius a schema:DefinedTerm,
         skos:Concept,
         appn:ObservedVariable,
         appn:Trait ;
-    dcterms:description "The radius of the Circle that has the same Area as the seed maximum Transverse section." ;
+    dcterms:description "The radius of the circle that has the same area as the seed maximum transverse section." ;
     dcterms:title "spike CAT radius" ;
-    schema:description "The radius of the Circle that has the same Area as the seed maximum Transverse section." ;
+    schema:description "The radius of the circle that has the same area as the seed maximum transverse section." ;
     schema:name "spike CAT radius" ;
-    skos:altLabel "CAT_radius(mm)" ;
+    skos:altLabel "CAT_radius (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike CAT radius (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2836,9 +2820,9 @@ au:ov_SpikeCATRadiusStandardDeviation a schema:DefinedTerm,
         skos:Concept,
         appn:ObservedVariable,
         appn:Trait ;
-    dcterms:description "Standard deviation of Circle that has the same Area as the seed maximum Transverse section radius(mm)." ;
+    dcterms:description "Standard deviation of ircle that has the same area as the seed maximum transverse section radius(mm)." ;
     dcterms:title "spike CAT radius standard deviation" ;
-    schema:description "Standard deviation of Circle that has the same Area as the seed maximum Transverse section radius(mm)." ;
+    schema:description "Standard deviation of ircle that has the same area as the seed maximum transverse section radius(mm)." ;
     schema:name "spike CAT radius standard deviation" ;
     skos:altLabel "CAT_rSD" ;
     skos:inScheme au:cs_ObservedVariable ;
@@ -2887,9 +2871,9 @@ au:ov_SpikeSeedClassPercentage a schema:DefinedTerm,
         skos:Concept,
         appn:ObservedVariable,
         appn:Trait ;
-    dcterms:description "The percentage of grains classified as Seed Class 0, 1, 2, 3 on this spike." ;
+    dcterms:description "The percentage of grains classified as seed class 0, 1, 2, 3 on this spike." ;
     dcterms:title "spike seed class percentage" ;
-    schema:description "The percentage of grains classified as Seed Class 0, 1, 2, 3 on this spike." ;
+    schema:description "The percentage of grains classified as seed class 0, 1, 2, 3 on this spike." ;
     schema:name "spike seed class percentage" ;
     skos:altLabel "SeedClass" ;
     skos:inScheme au:cs_ObservedVariable ;
@@ -2908,7 +2892,7 @@ au:ov_SpikeSeedEarLength a schema:DefinedTerm,
     dcterms:title "spike seed ear length" ;
     schema:description "Longest distance between seeds base on their spatial positions." ;
     schema:name "spike seed ear length" ;
-    skos:altLabel "Earlength(mm)" ;
+    skos:altLabel "Earlength (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed ear length (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2925,7 +2909,7 @@ au:ov_SpikeSeedEarX a schema:DefinedTerm,
     dcterms:title "spike seed ear X" ;
     schema:description "Distance between the furthest apart seeds on X axis." ;
     schema:name "spike seed ear X" ;
-    skos:altLabel "Ear_X(mm)" ;
+    skos:altLabel "Ear_X (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed ear X (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2942,7 +2926,7 @@ au:ov_SpikeSeedEarY a schema:DefinedTerm,
     dcterms:title "spike seed ear Y" ;
     schema:description "Distance between the furthest apart seeds on Y axis." ;
     schema:name "spike seed ear Y" ;
-    skos:altLabel "Ear_Y(mm)" ;
+    skos:altLabel "Ear_Y (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed ear Y (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2959,7 +2943,7 @@ au:ov_SpikeSeedEarZ a schema:DefinedTerm,
     dcterms:title "spike seed ear Z" ;
     schema:description "Distance between the furthest apart seeds on Z axis." ;
     schema:name "spike seed ear Z" ;
-    skos:altLabel "Ear_Z(mm)" ;
+    skos:altLabel "Ear_Z (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed ear Z (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -2976,7 +2960,7 @@ au:ov_SpikeSeedLengthAverage a schema:DefinedTerm,
     dcterms:title "spike seed length average" ;
     schema:description "Average length of seeds on this spike." ;
     schema:name "spike seed length average" ;
-    skos:altLabel "SeedLength(mm)" ;
+    skos:altLabel "SeedLength (mm)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed length average (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3010,7 +2994,7 @@ au:ov_SpikeSeedMeanGrayValue a schema:DefinedTerm,
     dcterms:title "spike seed mean gray value" ;
     schema:description "Average gray value of the seeds on this spike, correlate to seed density. High MeanGrayValue = high seed density." ;
     schema:name "spike seed mean gray value" ;
-    skos:altLabel "MeanGrayValue(HU)" ;
+    skos:altLabel "MeanGrayValue (HU)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed mean gray value (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3044,8 +3028,7 @@ au:ov_SpikeSeedNumber a schema:DefinedTerm,
     dcterms:title "spike seed number" ;
     schema:description "Number of seeds detected on the spike." ;
     schema:name "spike seed number" ;
-    skos:altLabel "SeedCount_Spike",
-        "Seednumber" ;
+    skos:altLabel "Seednumber, SeedCount_Spike" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed number (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3079,7 +3062,7 @@ au:ov_SpikeSeedSize a schema:DefinedTerm,
     dcterms:title "spike seed size" ;
     schema:description "Averge seed size in mm3." ;
     schema:name "spike seed size" ;
-    skos:altLabel "Seedsize(mm3)" ;
+    skos:altLabel "Seedsize (mm3)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed size (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3092,9 +3075,9 @@ au:ov_SpikeSeedSizeStandardDeviation a schema:DefinedTerm,
         skos:Concept,
         appn:ObservedVariable,
         appn:Trait ;
-    dcterms:description "Standard deviation of Seed size." ;
+    dcterms:description "Standard deviation of seed size." ;
     dcterms:title "spike seed size standard deviation" ;
-    schema:description "Standard deviation of Seed size." ;
+    schema:description "Standard deviation of seed size." ;
     schema:name "spike seed size standard deviation" ;
     skos:altLabel "Seedsize_SD" ;
     skos:inScheme au:cs_ObservedVariable ;
@@ -3130,7 +3113,7 @@ au:ov_SpikeSeedSurfaceArea a schema:DefinedTerm,
     dcterms:title "spike seed surface area" ;
     schema:description "Average seed surface area (mm2)." ;
     schema:name "spike seed surface area" ;
-    skos:altLabel "Surfacearea(mm2)" ;
+    skos:altLabel "Surfacearea (mm2)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed surface area (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3182,7 +3165,7 @@ au:ov_SpikeSeedWeightAverage a schema:DefinedTerm,
     dcterms:title "spike seed weight average" ;
     schema:description "Average of seed weight on this spike." ;
     schema:name "spike seed weight average" ;
-    skos:altLabel "Seedweight_ave(g)" ;
+    skos:altLabel "Seedweight_ave (g)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed weight average (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3216,7 +3199,7 @@ au:ov_SpikeSeedWeightTotal a schema:DefinedTerm,
     dcterms:title "spike seed weight total" ;
     schema:description "Total weight of seeds." ;
     schema:name "spike seed weight total" ;
-    skos:altLabel "Seedweight_total(g)" ;
+    skos:altLabel "Seedweight_total (g)" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "spike seed weight total (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3230,12 +3213,12 @@ au:ov_SpikeletNumberPerSpike a schema:DefinedTerm,
         appn:ObservedVariable,
         appn:Trait ;
     dcterms:description "Number of spikelets per spike." ;
-    dcterms:title "spikelet number per spike " ;
+    dcterms:title "spikelet number per spike" ;
     schema:description "Number of spikelets per spike." ;
-    schema:name "spikelet number per spike " ;
+    schema:name "spikelet number per spike" ;
     skos:altLabel "SNS" ;
     skos:inScheme au:cs_ObservedVariable ;
-    skos:prefLabel "spikelet number per spike  (ObservedVariable)" ;
+    skos:prefLabel "spikelet number per spike (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
     appn:forBiologicalUnitType appnid:but_Spikelet ;
     appn:hasScale appnid:scale_Integer ;
@@ -3250,7 +3233,7 @@ au:ov_TotalDryWeight a schema:DefinedTerm,
     dcterms:title "total dry weight" ;
     schema:description "The total weight of shoots and roots after drying." ;
     schema:name "total dry weight" ;
-    skos:altLabel "total above and below ground dry weight " ;
+    skos:altLabel "total above and below ground dry weight" ;
     skos:inScheme au:cs_ObservedVariable ;
     skos:prefLabel "total dry weight (ObservedVariable)" ;
     appn:forBiologicalMaterial appnid:bm_AnyPlant ;
@@ -3310,6 +3293,54 @@ au:ov_WaterUseIndex a schema:DefinedTerm,
     appn:hasTrait au:ov_WaterUseIndex ;
     appn:usedMethod au:method_WaterUseIndex .
 
+au:platform_DroughtSpotter_1 a schema:IndividualProduct,
+        skos:Concept,
+        appn:ObservationUnit,
+        appn:Platform ;
+    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:title "DroughtSpotter_1" ;
+    schema:brand "phenospex" ;
+    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    schema:identifier "0032GE2" ;
+    schema:model "droughtspotter" ;
+    schema:name "DroughtSpotter_1" ;
+    schema:serialNumber "0032GE2" ;
+    skos:inScheme au:cs_Platform ;
+    skos:prefLabel "DroughtSpotter_1 (Platform)" ;
+    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+
+au:platform_DroughtSpotter_2 a schema:IndividualProduct,
+        skos:Concept,
+        appn:ObservationUnit,
+        appn:Platform ;
+    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:title "DroughtSpotter_2" ;
+    schema:brand "phenospex" ;
+    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    schema:identifier "0033GE2" ;
+    schema:model "droughtspotter" ;
+    schema:name "DroughtSpotter_2" ;
+    schema:serialNumber "0033GE2" ;
+    skos:inScheme au:cs_Platform ;
+    skos:prefLabel "DroughtSpotter_2 (Platform)" ;
+    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+
+au:platform_DroughtSpotter_3 a schema:IndividualProduct,
+        skos:Concept,
+        appn:ObservationUnit,
+        appn:Platform ;
+    dcterms:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    dcterms:title "DroughtSpotter_3" ;
+    schema:brand "phenospex" ;
+    schema:description "A gravimetric platform with precision irrigation to assess transpiration dynamics of plants with a precision of up to 1g" ;
+    schema:identifier "P144001" ;
+    schema:model "droughtspotter" ;
+    schema:name "DroughtSpotter_3" ;
+    schema:serialNumber "P144001" ;
+    skos:inScheme au:cs_Platform ;
+    skos:prefLabel "DroughtSpotter_3 (Platform)" ;
+    appn:hasPlatformType appnid:pt_GravimetricPlantPhenotyping .
+
 au:platform_IF1200_1 a schema:IndividualProduct,
         skos:Concept,
         appn:ObservationUnit,
@@ -3330,10 +3361,10 @@ au:platform_M3M_1 a schema:IndividualProduct,
         skos:Concept,
         appn:ObservationUnit,
         appn:Platform ;
-    dcterms:description "DJI Mavic 3 Multispectral " ;
+    dcterms:description "DJI Mavic 3 Multispectral" ;
     dcterms:title "M3M_1" ;
     schema:brand "DJI" ;
-    schema:description "DJI Mavic 3 Multispectral " ;
+    schema:description "DJI Mavic 3 Multispectral" ;
     schema:identifier "1581F5FKD238K00DF6NJ" ;
     schema:model "mavic 3 multispectral" ;
     schema:name "M3M_1" ;
@@ -3418,6 +3449,7 @@ au:sensor_DroughtSpotter_1 a schema:IndividualProduct,
     schema:brand "phenospex" ;
     schema:description "A load cell is an electromechanical sensor that converts an applied load or weight into an electrical signal for determining mass" ;
     schema:identifier "0032GE2" ;
+    schema:model "DroughtSpotter" ;
     schema:name "DroughtSpotter_1" ;
     schema:serialNumber "0032GE2" ;
     skos:inScheme au:cs_Sensor ;
@@ -3433,6 +3465,7 @@ au:sensor_DroughtSpotter_2 a schema:IndividualProduct,
     schema:brand "phenospex" ;
     schema:description "A load cell is an electromechanical sensor that converts an applied load or weight into an electrical signal for determining mass" ;
     schema:identifier "0033GE2" ;
+    schema:model "DroughtSpotter" ;
     schema:name "DroughtSpotter_2" ;
     schema:serialNumber "0033GE2" ;
     skos:inScheme au:cs_Sensor ;
@@ -3448,6 +3481,7 @@ au:sensor_DroughtSpotter_3 a schema:IndividualProduct,
     schema:brand "phenospex" ;
     schema:description "A load cell is an electromechanical sensor that converts an applied load or weight into an electrical signal for determining mass" ;
     schema:identifier "P144001" ;
+    schema:model "DroughtSpotter" ;
     schema:name "DroughtSpotter_3" ;
     schema:serialNumber "P144001" ;
     skos:inScheme au:cs_Sensor ;
@@ -3477,46 +3511,55 @@ au:cs_BiologicalUnitType a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the BiologicalUnitType class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "BiologicalUnitType" ;
     schema:description "Concept scheme including instances of the BiologicalUnitType class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "BiologicalUnitType" .
+    schema:name "BiologicalUnitType" ;
+    skos:prefLabel "BiologicalUnitType" .
 
 au:cs_Deployment a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the Deployment class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "Deployment" ;
     schema:description "Concept scheme including instances of the Deployment class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "Deployment" .
+    schema:name "Deployment" ;
+    skos:prefLabel "Deployment" .
 
 au:cs_Scale a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the Scale class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "Scale" ;
     schema:description "Concept scheme including instances of the Scale class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "Scale" .
-
-au:cs_Platform a skos:ConceptScheme ;
-    dcterms:description "Concept scheme including instances of the Platform class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    dcterms:title "Platform" ;
-    schema:description "Concept scheme including instances of the Platform class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "Platform" .
+    schema:name "Scale" ;
+    skos:prefLabel "Scale" .
 
 au:cs_Sensor a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the Sensor class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "Sensor" ;
     schema:description "Concept scheme including instances of the Sensor class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "Sensor" .
+    schema:name "Sensor" ;
+    skos:prefLabel "Sensor" .
+
+au:cs_Platform a skos:ConceptScheme ;
+    dcterms:description "Concept scheme including instances of the Platform class from the Adelaide University node of the Australian Plant Phenomics Network" ;
+    dcterms:title "Platform" ;
+    schema:description "Concept scheme including instances of the Platform class from the Adelaide University node of the Australian Plant Phenomics Network" ;
+    schema:name "Platform" ;
+    skos:prefLabel "Platform" .
 
 au:cs_GrowthFacility a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the GrowthFacility class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "GrowthFacility" ;
     schema:description "Concept scheme including instances of the GrowthFacility class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "GrowthFacility" .
+    schema:name "GrowthFacility" ;
+    skos:prefLabel "GrowthFacility" .
 
 au:cs_Method a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the Method class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "Method" ;
     schema:description "Concept scheme including instances of the Method class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "Method" .
+    schema:name "Method" ;
+    skos:prefLabel "Method" .
 
 au:cs_ObservedVariable a skos:ConceptScheme ;
     dcterms:description "Concept scheme including instances of the ObservedVariable class from the Adelaide University node of the Australian Plant Phenomics Network" ;
     dcterms:title "ObservedVariable" ;
     schema:description "Concept scheme including instances of the ObservedVariable class from the Adelaide University node of the Australian Plant Phenomics Network" ;
-    schema:name "ObservedVariable" .
+    schema:name "ObservedVariable" ;
+    skos:prefLabel "ObservedVariable" .
+

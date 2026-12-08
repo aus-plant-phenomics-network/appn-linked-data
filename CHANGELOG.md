@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `ExcelParser.serialize()` now runs `validate()` itself if it has not been run
+  since the most recent `parse()`, so a vocabulary can no longer be written
+  without carrying over the terms of its published version.
+
 ### Deprecated
 
 ### Removed

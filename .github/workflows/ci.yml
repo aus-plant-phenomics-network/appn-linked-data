@@ -9,6 +9,9 @@ on:
   pull_request:
   push:
     branches: [main]
+  # Started by the Generate Vocabularies workflow, whose own commits cannot
+  # trigger a pull_request run.
+  workflow_dispatch:
 
 # Least privilege at the workflow level; widen per job, never here (§3.11).
 permissions:

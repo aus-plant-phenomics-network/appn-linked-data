@@ -1,10 +1,28 @@
-# Build vocabularies from spreadsheets
+# Generate Turtle vocabularies from the Excel templates and open a pull request.
+#
+#   1. Someone pushes a changed spreadsheet in src/vocabulary_templates/ to a
+#      branch (never main).
+#   2. This workflow regenerates the Turtle files in src/appn_linked_data/assets/.
+#   3. The per-node issue reports are attached to the run as an artifact and
+#      shown in the job summary.
+#   4. The pytest suite runs against the regenerated vocabularies.
+#   5. If it passes, the Turtle files are committed to the same branch and a
+#      pull request to main is opened (or updated) with reviewers requested.
+#
+# Repository setup this relies on:
+#   - Settings > Actions > General > "Allow GitHub Actions to create and
+#     approve pull requests" is ticked.
+#   - Settings > Secrets and variables > Actions > Variables:
+#       VOCABULARY_REVIEWERS  comma-separated GitHub usernames asked to review
+#       VOCABULARY_CC         comma-separated GitHub usernames @mentioned
+#     Both are optional. Without VOCABULARY_REVIEWERS the review request goes
+#     to the fallback reviewer named in the "Open or update" step.
 name: Generate Vocabularies
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches-ignore: [main]
     paths:
       - src/vocabulary_templates/*.xlsx
 
@@ -12,34 +30,182 @@ on:
 permissions:
   contents: read
 
+# A newer push to the same branch supersedes an older run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  check:
-    name: Generate turtle vocabularies
+  generate:
+    name: Generate vocabularies and open a pull request
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        # Matrix across every version the project claims to support (§3.11).
-        python-version: ["3.12"]
-
+    timeout-minutes: 20
+    permissions:
+      contents: write        # Commit the generated Turtle files to the branch.
+      pull-requests: write   # Open the pull request and request reviews.
+      actions: write         # Start the CI workflow on the generated commit.
+    env:
+      # Never interpolate github.* directly into run: — pass via env (§3.11).
+      BRANCH: ${{ github.ref_name }}
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
+      ASSETS_DIR: src/appn_linked_data/assets
+      REPORTS_DIR: build/vocabulary
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
+      - name: Refuse to run on the default branch
+        run: |
+          if [[ "${BRANCH}" == "${BASE_BRANCH}" ]]; then
+            echo "::error::Run this workflow from a branch, not ${BASE_BRANCH}. It commits to the branch it runs on."
+            exit 1
+          fi
 
-      - uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38  # v5.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          python-version: ${{ matrix.python-version }}
+          # The branch tip rather than the pushed commit, so the generated
+          # commit can be pushed back without a rebase.
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
           cache: "pip"
           cache-dependency-path: pyproject.toml
 
       - name: Install
-        run: make install
+        run: pip install -e ".[dev]"
 
-      - name: Build
-        run: python src/appn_linked_data/vocabulariser.py
+      - name: Generate vocabularies
+        run: python src/appn_linked_data/vocabulariser.py --output-dir "${ASSETS_DIR}"
 
-      - name: Upload built vocabularies and reports
-        uses: actions/upload-artifact@v7.0.2
+      - name: Publish issue reports to the job summary
+        # Reviewers should see results without opening logs (§3.11).
+        if: always()
+        run: |
+          shopt -s nullglob
+          {
+            echo "### Vocabulary issue reports"
+            echo ""
+            for report in "${REPORTS_DIR}"/*_report.txt; do
+              echo "#### $(basename "${report}" _report.txt)"
+              echo ""
+              echo '~~~~text'
+              cat "${report}"
+              echo '~~~~'
+              echo ""
+            done
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Upload issue reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
-          name: Built vocabularies
-          path: build/
+          name: vocabulary-issue-reports
+          path: |
+            build/vocabulary/*_report.txt
+            build/vocabulary/issues.json
+          if-no-files-found: warn
+
+      - name: Test
+        # Same selection as the CI workflow. Nothing is committed and no pull
+        # request is opened unless this passes.
+        run: pytest -m "not integration"
+        env:
+          # Turns on the issue-log assertions in tests/test_vocabulary_issues.py.
+          APPN_VOCABULARY_ISSUE_LOG: build/vocabulary/issues.json
+
+      - name: Commit generated vocabularies
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "${ASSETS_DIR}"/*_vocabulary.ttl
+          if git diff --cached --quiet; then
+            echo "Generated vocabularies are unchanged; nothing to commit."
+            echo "committed=false" >> "${GITHUB_OUTPUT}"
+          else
+            git commit -m "chore: regenerate vocabularies from spreadsheets"
+            git push origin "HEAD:${BRANCH}"
+            echo "committed=true" >> "${GITHUB_OUTPUT}"
+          fi
+
+      - name: Open or update the pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          # Fallback reviewer for end-to-end testing until the variable is set.
+          REVIEWERS: ${{ vars.VOCABULARY_REVIEWERS || 'alisha17' }}
+          CC: ${{ vars.VOCABULARY_CC }}
+          PUSHER: ${{ github.actor }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          shopt -s nullglob
+
+          # "alice, bob" -> "@alice @bob"
+          cc_mentions=""
+          IFS=',' read -ra cc_users <<< "${CC}"
+          for user in "${cc_users[@]}"; do
+            user="${user//[[:space:]]/}"
+            [[ -n "${user}" ]] && cc_mentions+="@${user} "
+          done
+
+          body="${RUNNER_TEMP}/pr-body.md"
+          {
+            echo "Vocabulary spreadsheets on \`${BRANCH}\` were updated by @${PUSHER}."
+            echo "The Turtle files in \`${ASSETS_DIR}/\` were regenerated from them and the test suite passed ([workflow run](${RUN_URL}))."
+            echo ""
+            echo "Please review the changes to the \`.ttl\` files and the issue reports below, then merge."
+            if [[ -n "${cc_mentions}" ]]; then
+              echo ""
+              echo "cc ${cc_mentions}"
+            fi
+            echo ""
+            echo "<details><summary>Issue reports</summary>"
+            echo ""
+            for report in "${REPORTS_DIR}"/*_report.txt; do
+              echo "**$(basename "${report}" _report.txt)**"
+              echo ""
+              echo '~~~~text'
+              # Keep the whole body well inside GitHub's 65,536 character limit.
+              head -c 4000 "${report}"
+              echo ""
+              echo '~~~~'
+              echo ""
+            done
+            echo "</details>"
+          } > "${body}"
+
+          number="$(gh pr list --head "${BRANCH}" --base "${BASE_BRANCH}" --state open --json number --jq '.[0].number // empty')"
+          if [[ -z "${number}" ]]; then
+            url="$(gh pr create --base "${BASE_BRANCH}" --head "${BRANCH}" \
+              --title "Vocabulary update: ${BRANCH}" --body-file "${body}")"
+            number="${url##*/}"
+            echo "created=true" >> "${GITHUB_OUTPUT}"
+            echo "Opened ${url}"
+          else
+            # Someone already opened the pull request: leave their description
+            # alone and add the latest reports as a comment.
+            gh pr comment "${number}" --body-file "${body}"
+            echo "created=false" >> "${GITHUB_OUTPUT}"
+            echo "Updated pull request #${number}"
+          fi
+
+          # A review request is what sends the notification email. It is
+          # rejected for the pull request's own author, so do not fail on it.
+          IFS=',' read -ra reviewers <<< "${REVIEWERS}"
+          for user in "${reviewers[@]}"; do
+            user="${user//[[:space:]]/}"
+            [[ -z "${user}" ]] && continue
+            gh api --silent -X POST "repos/${GH_REPO}/pulls/${number}/requested_reviewers" \
+              -f "reviewers[]=${user}" \
+              || echo "::warning::Could not request a review from ${user}."
+          done
+
+      - name: Start CI on the pull request branch
+        # Commits and pull requests made with GITHUB_TOKEN do not trigger other
+        # workflows, so the usual pull_request CI run would never start. A
+        # workflow_dispatch is the one event the token is allowed to raise.
+        if: steps.commit.outputs.committed == 'true' || steps.pr.outputs.created == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run ci.yml --ref "${BRANCH}"

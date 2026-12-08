@@ -1006,6 +1006,11 @@ class ExcelParser:
             c.name: c for c in self.dictionary.list_classes(namespace=APPN_SCHEMA)
         }
 
+        # True once `validate` has run against everything parsed so far. Reset
+        # by `parse`, and checked by `serialize` so that a vocabulary can never
+        # be written without the backwards-compatibility checks.
+        self._validated = False
+
     def parse(self, excel_path: Path) -> None:
         """Read Excel spreadsheet and parse all instances.
 
@@ -1019,8 +1024,16 @@ class ExcelParser:
 
         :param excel_path: Path to Excel file.
         """
+        # Anything parsed from here on has not been validated. A vocabulary may
+        # be assembled from several spreadsheets, so validation is left until
+        # the caller asks for it or until `serialize`, not run per spreadsheet.
+        self._validated = False
         try:
-            for sheet in pd.ExcelFile(excel_path).sheet_names:
+            # Close the workbook once the sheet names are known; each sheet is
+            # re-read by `pd.read_excel` below.
+            with pd.ExcelFile(excel_path) as excel_file:
+                sheet_names = excel_file.sheet_names
+            for sheet in sheet_names:
                 # Process any sheet with a name matching an APPN schema class name OR
                 # mapped to a class name using `sheet_aliases`
                 sheet_class = LinkedDataSettings().get_sheet_aliases().get(sheet, sheet)  # type: ignore[arg-type]
@@ -1215,14 +1228,24 @@ class ExcelParser:
         # As additional verification methods are added, ensure that all tests
         # are run by anding their return values with a rolling status.
         valid = self.verify_existing_terms()
-        return self.verify_referenced_objects() and valid
+        valid = self.verify_referenced_objects() and valid
+        self._validated = True
+        return valid
 
     def serialize(self, vocabulary_path: Path, output_format: str = "ttl") -> bool:
         """Write the vocabulary to a file.
 
+        Runs `validate` first if it has not been run since the most recent
+        `parse`. The output may replace the published copy of the vocabulary,
+        so this guarantees that terms from the published version are carried
+        over even if the caller never validated. Call `validate` explicitly
+        inside `collect_records` to capture the issues it reports.
+
         :param vocabulary_path: Path for output file.
-        :param format: Specifies linked data output format, with Turtle as default.
+        :param output_format: Specifies linked data output format, with Turtle as default.
         :return: True if successful.
         """
+        if not self._validated:
+            self.validate()
         self.graph.serialize(destination=vocabulary_path, format=output_format)
         return True

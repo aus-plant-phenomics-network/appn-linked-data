@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import logging
 from datetime import datetime
+from pathlib import Path
 
 import pytest
 from appn_logging import collect_records
@@ -24,6 +25,7 @@ from appn_linked_data import (
 )
 from appn_linked_data.ld_issue import ISSUE_TYPE, IssueType
 from appn_linked_data.ld_parser import (
+    ExcelParser,
     NewPropertyHandler,
     NullPropertyHandler,
 )
@@ -360,3 +362,71 @@ def test_xml_types(modified_dictionary: Dictionary) -> None:
         assert all(
             issue.__dict__[ISSUE_TYPE] == IssueType.BAD_VALUE for issue in issues
         )
+
+
+### ExcelParser: validation before serialisation ##############################
+
+TEST_NODE = "AU"
+TEST_SPREADSHEET = Path("tests/appn-test-excel-form.xlsx")
+
+
+def _node_parser() -> ExcelParser:
+    """`ExcelParser` for a node vocabulary, starting from an empty graph."""
+    organisation = LinkedDataSettings().get_organisation_by_id(TEST_NODE)
+    assert organisation is not None
+    return ExcelParser(
+        organisation, generate_concepts=True, load_organisation_vocabulary=False
+    )
+
+
+def test_serialize_validates_when_caller_did_not(tmp_path: Path) -> None:
+    """Published terms survive even if the caller never calls `validate`.
+
+    Nothing is parsed, so every published term is missing from the new graph.
+    `serialize` must restore them rather than write an empty vocabulary over
+    the published one.
+    """
+    parser = _node_parser()
+    published = Dictionary()
+    published.load(parser.organisation.namespace)  # type: ignore[arg-type]
+    published_instances = published.list_unique_subjects()
+    assert len(published_instances) > 0
+
+    vocabulary_path = tmp_path / "vocabulary.ttl"
+    with collect_records(key=ISSUE_TYPE) as logged_issues:
+        assert parser.serialize(vocabulary_path)
+        issue_types = {record.__dict__[ISSUE_TYPE] for record in logged_issues}
+    assert IssueType.MISSING_INSTANCE in issue_types
+
+    written = Dictionary(Graph().parse(vocabulary_path))
+    written_instances = written.list_unique_subjects()
+    assert all(instance in written_instances for instance in published_instances)
+
+
+def test_serialize_validates_once_per_parse(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """`serialize` validates only if `validate` has not run since the last `parse`."""
+    parser = _node_parser()
+    calls = 0
+    validate = parser.validate
+
+    def counting_validate() -> bool:
+        nonlocal calls
+        calls += 1
+        return validate()
+
+    monkeypatch.setattr(parser, "validate", counting_validate)
+    vocabulary_path = tmp_path / "vocabulary.ttl"
+
+    # An explicit validate is not repeated, however many formats are written.
+    parser.validate()
+    parser.serialize(vocabulary_path)
+    parser.serialize(vocabulary_path)
+    assert calls == 1
+
+    # Parsing again invalidates the earlier result.
+    parser.parse(TEST_SPREADSHEET)
+    parser.serialize(vocabulary_path)
+    parser.serialize(vocabulary_path)
+    assert calls == 2

@@ -16,7 +16,7 @@
 #       VOCABULARY_REVIEWERS  comma-separated GitHub usernames asked to review
 #       VOCABULARY_CC         comma-separated GitHub usernames @mentioned
 #     Both are optional. Without VOCABULARY_REVIEWERS the review request goes
-#     to the fallback reviewer named in the "Open or update" step.
+#     to the fallback reviewers named in the "Open or update" step.
 name: Generate Vocabularies
 
 on:
@@ -132,8 +132,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
-          # Fallback reviewer for end-to-end testing until the variable is set.
-          REVIEWERS: ${{ vars.VOCABULARY_REVIEWERS || 'alisha17' }}
+          # Fallback reviewers until the variable is set: everyone reviews each
+          # vocabulary update while the process as a whole is being settled.
+          REVIEWERS: ${{ vars.VOCABULARY_REVIEWERS || 'rakesh-david,LilyAndres,dhobern' }}
           CC: ${{ vars.VOCABULARY_CC }}
           PUSHER: ${{ github.actor }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
